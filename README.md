@@ -153,6 +153,7 @@ Tools are selected for practical value, accessibility, and quality — not for p
 
 ## Video Tools
 
+- [NanoPix WebM to MP4](https://nanopix.io/convert/webm-to-mp4) - Convert WebM video to MP4 locally in the browser without an account.
 - [Video Size Reducer](https://videosizereducer.org) - Compress MP4 videos by target size or quality preset in the browser.
 
 ## Generators
